@@ -1,0 +1,5 @@
+# Keep LF endings: these files run inside the Linux container
+*.sh   text eol=lf
+*.sql  text eol=lf
+*.yml  text eol=lf
+*.md   text eol=lf
